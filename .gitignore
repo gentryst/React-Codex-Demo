@@ -1,0 +1,70 @@
+# Project-wide gitignore
+
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build outputs
+dist/
+build/
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# Development
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.env.local
+.env.*.local
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vs/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Environment
+*.env
+!.env.example
+
+# Temp files
+*.tmp
+*.temp
+*.bak
+
+# API artifacts
+api/.vs/
+api/bin/
+api/obj/
+
+# React artifacts
+react-codex-demo/dist/
+react-codex-demo/build/
+react-codex-demo/.next/
